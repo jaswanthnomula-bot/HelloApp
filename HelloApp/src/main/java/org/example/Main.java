@@ -3,28 +3,17 @@
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
  /*
-  *HelloApp UC6
+  *HelloApp UC7
   *
   *@author Jaswanth
-  *@version 6.0
+  *@version 7.0
   */
 
  public class Main {
      public static void main(String[] args) {
-         if (args.length == 0) {
-             System.out.println("Hello, World!");
-             return;
-         }
-
-         StringBuilder nameBuilder = new StringBuilder();
-
-         for (String arg : args) {
-             nameBuilder.append(arg).append(", ");
-         }
-
-         String names = "";
-         if (nameBuilder.length() > 0) {
-             names = nameBuilder.substring(0, nameBuilder.length() - 2);
+         String names = "World";
+         if (args.length > 0) {
+             names = String.join(", ", args);
          }
 
          System.out.println("Hello, " + names + "!");
