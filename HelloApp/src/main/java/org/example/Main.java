@@ -3,10 +3,10 @@
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
  /*
-  *HelloApp UC4
+  *HelloApp UC5
   *
   *@author Jaswanth
-  *@version 4.0
+  *@version 5.0
   */
 
  public class Main {
@@ -14,11 +14,13 @@
          String name = "World";
 
          StringBuilder nameBuilder = new StringBuilder();
-         for (int i = 0; i < args.length; i++) {
-             nameBuilder.append(args[i]);
-             if (i < args.length - 1) {
+         boolean first = true;
+         for (String arg : args) {
+             if(!first){
                  nameBuilder.append(", ");
              }
+             nameBuilder.append(arg);
+             first = false;
              name = nameBuilder.toString();
          }
 
